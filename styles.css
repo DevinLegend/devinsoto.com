@@ -18,12 +18,9 @@
     --accent-app: #34c759;
     --accent-legend: #ff6b35;
     --accent-webapps: #00d4ff;
-    --accent-ww: #a78bfa;
     --accent-rift: #ff4d8d;
     --accent-snake: #d6ff4a;
     --accent-ig: #ec4899;
-    --accent-slice: #f5c16c;
-    --accent-wreath: #d7b48a;
     --accent-spawn: #38bdf8;
     --radius: 16px;
     --transition: 0.3s cubic-bezier(.4,0,.2,1);
@@ -137,11 +134,6 @@ body::after {
     box-shadow: 0 8px 30px rgba(0, 212, 255, 0.15);
 }
 
-.link-card--ww:hover {
-    border-color: var(--accent-ww);
-    box-shadow: 0 8px 30px rgba(167, 139, 250, 0.15);
-}
-
 .link-card--rift:hover {
     border-color: var(--accent-rift);
     box-shadow: 0 8px 30px rgba(255, 77, 141, 0.15);
@@ -155,16 +147,6 @@ body::after {
 .link-card--ig:hover {
     border-color: var(--accent-ig);
     box-shadow: 0 8px 30px rgba(236, 72, 153, 0.15);
-}
-
-.link-card--slice:hover {
-    border-color: var(--accent-slice);
-    box-shadow: 0 8px 30px rgba(245, 193, 108, 0.15);
-}
-
-.link-card--wreath:hover {
-    border-color: var(--accent-wreath);
-    box-shadow: 0 8px 30px rgba(215, 180, 138, 0.15);
 }
 
 .link-card--spawn:hover {
@@ -209,11 +191,6 @@ body::after {
     color: var(--accent-webapps);
 }
 
-.link-card--ww .link-card__icon {
-    background: rgba(167, 139, 250, 0.12);
-    color: var(--accent-ww);
-}
-
 .link-card--rift .link-card__icon {
     background: rgba(255, 77, 141, 0.12);
     color: var(--accent-rift);
@@ -227,16 +204,6 @@ body::after {
 .link-card--ig .link-card__icon {
     background: rgba(236, 72, 153, 0.12);
     color: var(--accent-ig);
-}
-
-.link-card--slice .link-card__icon {
-    background: rgba(245, 193, 108, 0.12);
-    color: var(--accent-slice);
-}
-
-.link-card--wreath .link-card__icon {
-    background: rgba(215, 180, 138, 0.12);
-    color: var(--accent-wreath);
 }
 
 .link-card--spawn .link-card__icon {
@@ -285,8 +252,7 @@ body::after {
     animation: fadeUp 0.6s 0.3s ease-out both;
 }
 
-.hub__switcher .hub__links,
-.hub__links.hub__agency {
+.hub__switcher .hub__links {
     animation: none;
 }
 
